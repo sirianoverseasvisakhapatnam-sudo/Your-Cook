@@ -2,6 +2,8 @@
 
 A modern AI-powered recipe generator. Ask for any dish and get a professional recipe instantly.
 
+**🌟 Live Demo: [https://your-cook-five.vercel.app/](https://your-cook-five.vercel.app/)**
+
 ## Features
 - AI-powered recipe generation (Gemini 3 Flash)
 - Structured recipe data (Ingredients, Steps, Tips)
