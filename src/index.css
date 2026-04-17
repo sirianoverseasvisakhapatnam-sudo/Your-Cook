@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-brand-orange: #F27D26;
+  --color-brand-cream: #FFFDF5;
+  --color-brand-ink: #2D2A26;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-cream text-brand-ink font-sans;
+  }
+}
+
+.recipe-card {
+  @apply bg-white rounded-3xl shadow-xl shadow-orange-900/5 border border-orange-100 overflow-hidden;
+}
+
+.btn-primary {
+  @apply bg-brand-orange text-white px-8 py-4 rounded-2xl font-semibold transition-all hover:scale-[1.02] active:scale-[0.98] hover:shadow-lg hover:shadow-orange-500/20 disabled:opacity-50 disabled:scale-100;
+}
